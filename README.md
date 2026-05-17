@@ -1,4 +1,4 @@
-# rastertorw403b
+# Munbyn RW403 USB cups drivers
 
 CUPS raster filter for the Munbyn RW403B USB thermal label printer.
 
@@ -19,37 +19,45 @@ Download the `.deb` for your architecture from the [Releases](../../releases) pa
 
 ```bash
 # amd64 / x86_64
-sudo dpkg -i munbyn-rw403b_1.0.0_amd64.deb
+$ sudo dpkg -i munbyn-rw403b_1.0.0_amd64.deb
 
 # arm64 / aarch64 (e.g. 64-bit Raspberry Pi)
-sudo dpkg -i munbyn-rw403b_1.0.0_arm64.deb
+$ sudo dpkg -i munbyn-rw403b_1.0.0_arm64.deb
 
 # armhf / ARMv7 (e.g. 32-bit Raspberry Pi)
-sudo dpkg -i munbyn-rw403b_1.0.0_armhf.deb
+$ sudo dpkg -i munbyn-rw403b_1.0.0_armhf.deb
 ```
 
 CUPS is restarted automatically so it picks up the new filter and PPD.
 
 ## Printer Setup
 
-Add the printer with `lpadmin`:
+Add the printer with `lpadmin`. First identify the network port of the printer with `lpinfo´.
 
 ```bash
-sudo lpadmin -p RW403B -E \
-    -v usb://Munbyn/RW403B \
+$ sudo lpinfo -v | grep RW403B
+direct usb://Munbyn/RW403B?serial=xxxx
+
+$ sudo lpadmin -p RW403B -E \
+    -v sb://Munbyn/RW403B?serial=xxxx \
     -P /usr/share/ppd/munbyn/RW403B.ppd
 ```
 
 Verify the printer is ready:
 
 ```bash
-lpstat -p RW403B
+$ lpstat -p RW403B
 ```
 
 Print a test page:
 
 ```bash
-lp -d RW403B /usr/share/cups/data/testprint
+$ lp -d RW403B /usr/share/cups/data/testprint
+```
+
+Remove the printer:
+```bash
+$ sudo lpadmin -x RW403B
 ```
 
 ## Build from Source
