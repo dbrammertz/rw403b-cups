@@ -1,0 +1,179 @@
+*PPD-Adobe:             "4.3"
+*%
+*% Munbyn RW403B — Linux CUPS driver
+*% Filter: rastertorw403b
+*% Author: Dirk Brammertz <mail@dirk-brammertz.de>
+*%
+*FormatVersion:         "4.3"
+*FileVersion:           "1.0.0"
+*LanguageVersion:       English
+*LanguageEncoding:      ISOLatin1
+*PCFileName:            "RW403B.ppd"
+*Manufacturer:          "Munbyn"
+*Product:               "(RW403B)"
+*ModelName:             "RW403B"
+*NickName:              "RW403B"
+*ShortNickName:         "RW403B"
+*1284DeviceID:          "MFG:Munbyn;CMD:XPP,XL;MDL:RW403B;CLS:PRINTER"
+*cupsVersion:           1.2
+*cupsManualCopies:      False
+*cupsFilter:            "application/vnd.cups-raster 0 rastertorw403b"
+*PSVersion:             "(3010.000) 550"
+*LanguageLevel:         "3"
+*ColorDevice:           False
+*DefaultColorSpace:     Gray
+*FileSystem:            False
+*Throughput:            "1"
+*LandscapeOrientation:  Plus90
+*VariablePaperSize:     True
+*TTRasterizer:          Type42
+
+*MaxMediaWidth:         "306.14"
+*MaxMediaHeight:        "6480"
+*HWMargins:             0.00 0.00 0.00 0.00
+*CustomPageSize True:   "pop pop pop <</PageSize[5 -2 roll]/ImagingBBox null>>setpagedevice"
+*ParamCustomPageSize    Width:          1 points 14.17 306.14
+*ParamCustomPageSize    Height:         2 points 14.17 6480
+*ParamCustomPageSize    WidthOffset:    3 points 0 0
+*ParamCustomPageSize    HeightOffset:   4 points 0 0
+*ParamCustomPageSize    Orientation:    5 int 0 0
+*RequiresPageRegion     All:            True
+
+*OpenUI *PageSize/Media Size: PickOne
+*OrderDependency: 10 AnySetup *PageSize
+*DefaultPageSize: w288h432
+*PageSize w114h85/40x30mm":    "<</PageSize[114 85]/ImagingBBox null>>setpagedevice"
+*PageSize w144h72/50x25mm":    "<</PageSize[144 72]/ImagingBBox null>>setpagedevice"
+*PageSize w162h90/57x32mm":    "<</PageSize[162 90]/ImagingBBox null>>setpagedevice"
+*PageSize w180h108/63x38mm":   "<</PageSize[180 108]/ImagingBBox null>>setpagedevice"
+*PageSize w216h144/76x51mm":   "<</PageSize[216 144]/ImagingBBox null>>setpagedevice"
+*PageSize w216h360/76x127mm":  "<</PageSize[216 360]/ImagingBBox null>>setpagedevice"
+*PageSize w288h432/101x152mm": "<</PageSize[288 432]/ImagingBBox null>>setpagedevice"
+*CloseUI: *PageSize
+
+*OpenUI *PageRegion/Media Size: PickOne
+*OrderDependency: 10 AnySetup *PageRegion
+*DefaultPageRegion: w288h432
+*PageRegion w114h85/40x30mm":    "<</PageSize[114 85]/ImagingBBox null>>setpagedevice"
+*PageRegion w144h72/50x25mm":    "<</PageSize[144 72]/ImagingBBox null>>setpagedevice"
+*PageRegion w162h90/57x32mm":    "<</PageSize[162 90]/ImagingBBox null>>setpagedevice"
+*PageRegion w180h108/63x38mm":   "<</PageSize[180 108]/ImagingBBox null>>setpagedevice"
+*PageRegion w216h144/76x51mm":   "<</PageSize[216 144]/ImagingBBox null>>setpagedevice"
+*PageRegion w216h360/76x127mm":  "<</PageSize[216 360]/ImagingBBox null>>setpagedevice"
+*PageRegion w288h432/101x152mm": "<</PageSize[288 432]/ImagingBBox null>>setpagedevice"
+*CloseUI: *PageRegion
+
+*DefaultImageableArea: w288h432
+*ImageableArea w114h85/40x30mm":    "0 0 114 85"
+*ImageableArea w144h72/50x25mm":    "0 0 144 72"
+*ImageableArea w162h90/57x32mm":    "0 0 162 90"
+*ImageableArea w180h108/63x38mm":   "0 0 180 108"
+*ImageableArea w216h144/76x51mm":   "0 0 216 144"
+*ImageableArea w216h360/76x127mm":  "0 0 216 360"
+*ImageableArea w288h432/101x152mm": "0 0 288 432"
+
+*DefaultPaperDimension: w288h432
+*PaperDimension w114h85/40x30mm":    "114 85"
+*PaperDimension w144h72/50x25mm":    "144 72"
+*PaperDimension w162h90/57x32mm":    "162 90"
+*PaperDimension w180h108/63x38mm":   "180 108"
+*PaperDimension w216h144/76x51mm":   "216 144"
+*PaperDimension w216h360/76x127mm":  "216 360"
+*PaperDimension w288h432/101x152mm": "288 432"
+
+*OpenUI *Resolution/Resolution: PickOne
+*OrderDependency: 300 AnySetup *Resolution
+*DefaultResolution: 203dpi
+*Resolution 203dpi/203 dpi: "<</HWResolution[203 203]/cupsBitsPerColor 8/cupsRowCount 8/cupsRowFeed 0/cupsRowStep 0/cupsColorSpace 0>>setpagedevice"
+*CloseUI: *Resolution
+
+*OpenGroup: PrinterSettings/Printer Settings
+
+*OpenUI *MediaType/Label Type: PickOne
+*OrderDependency: 20 AnySetup *MediaType
+*DefaultMediaType: 1
+*MediaType 1/Gap:        ""
+*MediaType 0/Continuous: ""
+*MediaType 2/Black Line: ""
+*CloseUI: *MediaType
+
+*OpenUI *GapHeight/Gap Height: PickOne
+*OrderDependency: 30 AnySetup *GapHeight
+*DefaultGapHeight: 3
+*GapHeight 0/0mm:   "%%"
+*GapHeight 1/1mm:   "%%"
+*GapHeight 2/2mm:   "%%"
+*GapHeight 3/3mm:   "%%"
+*GapHeight 4/4mm:   "%%"
+*GapHeight 5/5mm:   "%%"
+*GapHeight 6/6mm:   "%%"
+*GapHeight 7/7mm:   "%%"
+*GapHeight 8/8mm:   "%%"
+*GapHeight 9/9mm:   "%%"
+*GapHeight 10/10mm: "%%"
+*CloseUI: *GapHeight
+
+*OpenUI *GapOffset/Gap Offset: PickOne
+*OrderDependency: 30 AnySetup *GapOffset
+*DefaultGapOffset: 0
+*GapOffset 0/0mm:   "%%"
+*GapOffset 1/1mm:   "%%"
+*GapOffset 2/2mm:   "%%"
+*GapOffset 3/3mm:   "%%"
+*GapOffset 4/4mm:   "%%"
+*GapOffset 5/5mm:   "%%"
+*GapOffset 6/6mm:   "%%"
+*GapOffset 7/7mm:   "%%"
+*GapOffset 8/8mm:   "%%"
+*GapOffset 9/9mm:   "%%"
+*GapOffset 10/10mm: "%%"
+*CloseUI: *GapOffset
+
+*OpenUI *PrintSpeed/Speed: PickOne
+*OrderDependency: 110 AnySetup *PrintSpeed
+*DefaultPrintSpeed: 40
+*PrintSpeed 10/1: "%%"
+*PrintSpeed 20/2: "%%"
+*PrintSpeed 30/3: "%%"
+*PrintSpeed 40/4: "%%"
+*PrintSpeed 50/5: "%%"
+*PrintSpeed 60/6: "%%"
+*PrintSpeed 70/7: "%%"
+*PrintSpeed 80/8: "%%"
+*CloseUI: *PrintSpeed
+
+*OpenUI *Darkness/Density: PickOne
+*OrderDependency: 120 AnySetup *Darkness
+*DefaultDarkness: 12
+*Darkness 1:  "%%"
+*Darkness 2:  "%%"
+*Darkness 3:  "%%"
+*Darkness 4:  "%%"
+*Darkness 5:  "%%"
+*Darkness 6:  "%%"
+*Darkness 7:  "%%"
+*Darkness 8:  "%%"
+*Darkness 9:  "%%"
+*Darkness 10: "%%"
+*Darkness 11: "%%"
+*Darkness 12: "%%"
+*Darkness 13: "%%"
+*Darkness 14: "%%"
+*Darkness 15: "%%"
+*Darkness 16: "%%"
+*CloseUI: *Darkness
+
+*CloseGroup: PrinterSettings
+
+*DefaultFont: Courier
+*Font Courier: Standard "(002.004S)" Standard ROM
+*Font Courier-Bold: Standard "(002.004S)" Standard ROM
+*Font Helvetica: Standard "(001.006S)" Standard ROM
+*Font Helvetica-Bold: Standard "(001.007S)" Standard ROM
+*Font Times-Roman: Standard "(001.007S)" Standard ROM
+*Font Times-Bold: Standard "(001.007S)" Standard ROM
+*Font Symbol: Special "(001.007S)" Special ROM
+
+*%
+*% End of PPD
+*%

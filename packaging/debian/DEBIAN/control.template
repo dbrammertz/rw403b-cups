@@ -1,0 +1,13 @@
+Package: munbyn-rw403b
+Version: __VERSION__
+Section: utils
+Priority: optional
+Architecture: __ARCH__
+Maintainer: __MAINTAINER__
+Depends: cups
+Description:
+  CUPS raster filter for the Munbyn RW403B label printer
+  Converts CUPS raster (application/vnd.cups-raster) to native TSPL Mode 1
+  commands for the Munbyn RW403B thermal label printer.
+  No external dependencies required beyond CUPS itself.
+
