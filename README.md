@@ -39,7 +39,7 @@ $ sudo lpinfo -v | grep RW403B
 direct usb://Munbyn/RW403B?serial=xxxx
 
 $ sudo lpadmin -p RW403B -E \
-    -v sb://Munbyn/RW403B?serial=xxxx \
+    -v usb://Munbyn/RW403B?serial=xxxx \
     -P /usr/share/ppd/munbyn/RW403B.ppd
 ```
 
