@@ -9,7 +9,7 @@ The RW403B ships with no Linux driver. This filter bridges the gap: it accepts s
 - Linux (Debian, Raspberry Pi OS, or any derivative)
 - CUPS ≥ 1.2
 - Munbyn RW403B connected via USB
-- Go 1.26+ and `make` — only needed when building from source
+- Go 1.27+ and `make` — only needed when building from source
 
 Pre-built `.deb` packages are provided for **amd64 / x86_64**, **arm64 / aarch64** (e.g. Raspberry Pi 4/5, 64-bit), and **armhf / ARMv7** (e.g. Raspberry Pi 3/4, 32-bit).
 
