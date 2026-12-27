@@ -1,4 +1,4 @@
-# Munbyn RW403 USB cups drivers
+# Munbyn RW403B USB CUPS driver
 
 CUPS raster filter for the Munbyn RW403B USB thermal label printer.
 
@@ -32,14 +32,14 @@ CUPS is restarted automatically so it picks up the new filter and PPD.
 
 ## Printer Setup
 
-Add the printer with `lpadmin`. First identify the network port of the printer with `lpinfo´.
+Add the printer with `lpadmin`. First find the device URI of the printer with `lpinfo`.
 
 ```bash
 $ sudo lpinfo -v | grep RW403B
 direct usb://Munbyn/RW403B?serial=xxxx
 
 $ sudo lpadmin -p RW403B -E \
-    -v usb://Munbyn/RW403B?serial=xxxx \
+    -v "usb://Munbyn/RW403B?serial=xxxx" \
     -P /usr/share/ppd/munbyn/RW403B.ppd
 ```
 
@@ -74,9 +74,9 @@ make build-all      # All four targets (tests run before each)
 make deb-amd64      # .deb for amd64 only
 make deb-arm64      # .deb for arm64 only
 make deb-armv7      # .deb for armhf only
-make deb-all        # All three  targets
+make deb-all        # All three packages
 
-make all            # Build .deb packages for all architectures → dist/deb/
+make all            # Same as deb-all → dist/deb/
 make clean          # Remove all build artefacts
 ```
 
